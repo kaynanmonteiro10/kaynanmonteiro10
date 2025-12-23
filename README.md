@@ -1,16 +1,51 @@
-## Hi there 👋
+# 👋 Olá, eu sou Kaynan Monteiro
 
-<!--
-**kaynanmonteiro10/kaynanmonteiro10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎯 Analista de Dados| Estudante de Análise e Desenvolvimento de Sistemas  
+📍 Pindoretama – CE | Brasil
 
-Here are some ideas to get you started:
+Sou um desenvolvedor focado em **soluções práticas**, automação de processos e análise de dados.  
+Tenho interesse em tecnologia aplicada a negócios, finanças, lógica e sistemas inteligentes.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+## 🛠️ Tecnologias & Ferramentas
+
+- Python | SQL | JavaScript  
+- Pandas | Excel Avançado | Power BI  
+- VBA | Automação de Processos  
+- HTML | CSS  
+- Git | GitHub | VS Code
+
+---
+
+## 📌 Projetos em Destaque
+
+🔹 **K-Calculator**  
+Hub de ferramentas de cálculo para o dia a dia e uso profissional.
+
+🔹 **Automações em Python**  
+Scripts para otimização de tarefas e geração de relatórios.
+
+🔹 **K-Memo**  
+Sistema simples para registro, organização e consulta de anotações e ideias.
+
+🔹 **K-Finance**  
+Projeto de controle financeiro pessoal com foco em lógica, organização e análise de gastos.
+
+---
+
+## 🎵 Além da Tecnologia
+
+Sou **músico instrumentista** e autor de conteúdos que conectam  
+**ciência, lógica, filosofia e fé**.
+
+📄 Artigo: *A Existência de Deus: Uma Análise Interdisciplinar entre Matemática, Biologia, Lógica e Fé*
+
+---
+
+## 📫 Contato
+
+- 💼 LinkedIn: https://www.linkedin.com/in/kaynan-monteiro-2a855b256  
+- 🎼 Arranjos Musicais: https://audio.com/kaynan-monteiro  
+
+⭐ Sempre buscando evoluir tecnicamente e como ser humano.
