@@ -12,6 +12,24 @@
   <a href="https://github.com/kaynanmonteiro10/Nivelo"><img src="https://img.shields.io/badge/Nivelo-Revista_Digital-0F3D33?style=for-the-badge" alt="Nivelo"></a>
 </p>
 
+
+## 💻 `sobre-mim.js`
+
+```js
+const kaynan = {
+  nome: "Kaynan Monteiro",
+  de: "Pindoretama – CE, Brasil",
+  papel: ["Analista de Dados", "Founder da Nivelo", "Estudante de ADS"],
+  stack: ["Python", "SQL", "JavaScript", "TypeScript", "Next.js", "Supabase"],
+  construindo: "Nivelo — revista digital para pequenos negócios",
+  aprendendo: "sempre",
+  contato: "linkedin.com/in/kaynan-monteiro-2a855b256",
+};
+
+console.log("Seu negócio. Sua revista.");
+```
+
+
 ---
 
 ## 🚀 O que estou construindo agora
