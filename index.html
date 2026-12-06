@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kaynan Monteiro — Analista de Dados & Founder da Nivelo</title>
+<meta name="description" content="Kaynan Monteiro, Analista de Dados de Pindoretama-CE. Founder da Nivelo, revista digital para pequenos negócios.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="top">
+  <a class="logo" href="#">kaynan<span>.</span></a>
+  <nav>
+    <a href="#sobre">Sobre</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#skills">Skills</a>
+    <a href="#contato">Contato</a>
+  </nav>
+  <button id="themeBtn" aria-label="Trocar tema">🌙</button>
+</header>
+
+<main>
+  <section class="hero">
+    <p class="eyebrow">Pindoretama – CE · Brasil</p>
+    <h1>Olá, eu sou<br><span>Kaynan Monteiro</span></h1>
+    <p class="typing"><span id="typing"></span><span class="cursor">|</span></p>
+    <p class="lead">Analista de Dados e founder da <strong>Nivelo</strong> — revista digital para pequenos negócios, com pedido direto no WhatsApp e Instagram e a atendente virtual Lia, 24h.</p>
+    <div class="cta">
+      <a class="btn primary" href="#projetos">Ver projetos →</a>
+      <a class="btn" href="https://www.linkedin.com/in/kaynan-monteiro-2a855b256" target="_blank" rel="noopener">LinkedIn</a>
+    </div>
+    <div class="stats">
+      <div><strong>20</strong><span>repositórios</span></div>
+      <div><strong>5+</strong><span>projetos ativos</span></div>
+      <div><strong>7 dias</strong><span>grátis na Nivelo</span></div>
+    </div>
+  </section>
+
+  <section id="sobre" class="section">
+    <h2>Sobre mim, em código</h2>
+    <pre><code>const kaynan = {
+  nome: "Kaynan Monteiro",
+  papel: ["Analista de Dados", "Founder da Nivelo", "Estudante de ADS"],
+  stack: ["Python", "SQL", "JavaScript", "TypeScript", "Next.js", "Supabase"],
+  construindo: "Nivelo — revista digital para pequenos negócios",
+  aprendendo: "sempre",
+};</code></pre>
+    <p>Sou desenvolvedor focado em <strong>soluções práticas</strong>: automação de processos, análise de dados e tecnologia aplicada a negócios. Também sou músico instrumentista e autor de conteúdos que conectam ciência, lógica, filosofia e fé.</p>
+  </section>
+
+  <section id="projetos" class="section">
+    <h2>Projetos em destaque</h2>
+    <div class="filters">
+      <button class="active" data-filter="all">Todos</button>
+      <button data-filter="web">Web</button>
+      <button data-filter="dados">Dados</button>
+      <button data-filter="ferramentas">Ferramentas</button>
+    </div>
+    <div class="grid" id="projectGrid">
+      <article class="card" data-cat="web">
+        <span class="tag">Next.js · TypeScript · Supabase</span>
+        <h3>Nivelo</h3>
+        <p>Revista digital para pequenos negócios. Pedido direto no WhatsApp e Instagram, com a Lia atendendo 24h. Planos a partir de R$49/mês.</p>
+        <a href="https://github.com/kaynanmonteiro10/Nivelo" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+      <article class="card" data-cat="ferramentas">
+        <span class="tag">JavaScript · PWA</span>
+        <h3>K-Calculator</h3>
+        <p>Hub com 35 calculadoras para o dia a dia e uso profissional.</p>
+        <a href="https://github.com/kaynanmonteiro10/K-Calculator" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+      <article class="card" data-cat="dados">
+        <span class="tag">JavaScript</span>
+        <h3>K-Finance</h3>
+        <p>Controle financeiro pessoal com lógica, organização e análise de gastos.</p>
+        <a href="https://github.com/kaynanmonteiro10/K-Finance" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+      <article class="card" data-cat="ferramentas">
+        <span class="tag">JavaScript</span>
+        <h3>K-Memo</h3>
+        <p>Sistema simples para registrar, organizar e consultar anotações e ideias.</p>
+        <a href="https://github.com/kaynanmonteiro10/K-Memo" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+      <article class="card" data-cat="ferramentas">
+        <span class="tag">JavaScript</span>
+        <h3>PDF-Fusion</h3>
+        <p>Ferramentas para trabalhar com arquivos PDF.</p>
+        <a href="https://github.com/kaynanmonteiro10/PDF-Fusion" target="_blank" rel="noopener">Ver no GitHub →</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Tecnologias &amp; ferramentas</h2>
+    <ul class="chips">
+      <li>Python</li><li>SQL</li><li>JavaScript</li><li>TypeScript</li><li>Next.js</li>
+      <li>Pandas</li><li>Power BI</li><li>Excel Avançado</li><li>VBA</li><li>Supabase</li>
+      <li>HTML</li><li>CSS</li><li>Git</li><li>GitHub</li><li>VS Code</li>
+    </ul>
+    <div class="gh-stats">
+      <img src="https://github-readme-stats.vercel.app/api?username=kaynanmonteiro10&show_icons=true&theme=dark&hide_border=true" alt="Estatísticas do GitHub">
+      <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=kaynanmonteiro10&layout=compact&theme=dark&hide_border=true" alt="Linguagens mais usadas">
+    </div>
+  </section>
+
+  <section id="contato" class="section cta-box">
+    <h2>Vamos construir algo?</h2>
+    <p>Quer uma revista digital para o seu negócio ou trocar uma ideia sobre dados e automação? Fala comigo.</p>
+    <a class="btn primary" href="https://www.linkedin.com/in/kaynan-monteiro-2a855b256" target="_blank" rel="noopener">Chamar no LinkedIn →</a>
+    <a class="btn" href="https://audio.com/kaynan-monteiro" target="_blank" rel="noopener">Arranjos musicais</a>
+  </section>
+</main>
+
+<footer>
+  <p>© 2026 Kaynan Monteiro · Pindoretama – CE · Sempre buscando evoluir tecnicamente e como ser humano.</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
